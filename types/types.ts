@@ -20,3 +20,12 @@ export interface Totales {
 }
 
 export type CampoEditable = 'fecha' | 'nombre' | 'diezmo' | 'ofrenda' | 'otro';
+
+export interface OCRResult {
+  nombre: string;
+  diezmo: number;
+  ofrenda: number;
+  otro: number;
+  fecha: string;
+  confianza: number; 
+}
